@@ -1,0 +1,22 @@
+type Query {
+
+    allBooks:[Book]
+    getBooks(bookId: Int!): Book
+    getItem(itemId: Int!): Item
+}
+
+type Book implements Item{
+    id: ID!
+    name:String
+    desc:String
+    author:String
+}
+type Magazine implements Item {
+    id: ID!
+    name: String
+    description: String
+}
+interface Item {
+    id: ID!
+    name: String
+}
